@@ -68,6 +68,8 @@ Topics include:
 - Mesoscale eddy identification and tracking
 - Float–eddy proximity and contour containment
 
+[View the Part I computational notebook](notebooks/01ArgoInvestigation.ipynb)
+
 ### Part II — Inside the Anticyclone
 
 *Beyond the Search for an Origin*
@@ -89,7 +91,7 @@ Topics include:
 - Numerical integration and sensitivity experiments
 - Scientific uncertainty and methodological limitations
 
-[View the Part II computational notebook](notebooks/02ArgoWaterMassAnalysis.ipynb)
+[View the Part II computational notebook](notebooks/02ArgoWaterMassAnalysis_Github.ipynb)
 
 Embedded animation outputs have been removed from the GitHub publication
 copy to reduce file size. The corresponding Python code and static
